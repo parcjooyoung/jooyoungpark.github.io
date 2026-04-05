@@ -1,1 +1,71 @@
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  margin: 0;
+  color: #111;
+  background: #fff;
+  line-height: 1.6;
+}
 
+section {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+/* Intro */
+.intro h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+
+/* Headings */
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+/* Projects */
+.project {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.project img {
+  width: 100%;
+  height: auto;
+}
+
+.project-text h3 {
+  margin-top: 0;
+}
+
+/* Publications */
+ul {
+  padding-left: 20px;
+}
+
+/* Links */
+a {
+  color: #000;
+  text-decoration: underline;
+}
+
+a:hover {
+  opacity: 0.6;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .project {
+    grid-template-columns: 1fr;
+  }
+}
